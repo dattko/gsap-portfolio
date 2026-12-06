@@ -1,0 +1,32 @@
+@use 'global';
+@use 'functions' as fn;
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  height: global.$header-height;
+  background: global.$background;
+
+  &__logo-text,
+  &__link {
+    color: global.$textMuted;
+  }
+
+  &__logo {
+    font-size: fn.rem(16px);
+    font-weight: 700;
+  }
+
+  &__nav {
+    display: flex;
+    gap: fn.rem(4px);
+  }
+
+  &__link {
+    padding: 16px;
+    font-size: fn.rem(15px);
+  }
+}

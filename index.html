@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="장황민의 프론트엔드 개발 포트폴리오">
+    <title>장황민 | 프론트엔드 개발자</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..900&amp;family=Noto+Sans+KR:wght@400..900&amp;display=swap">
+    <link rel="stylesheet" href="/src/styles/index.scss">
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__logo">
+          <p class="header__logo-text">HM / UI WORKS</p>
+        </div>
+        <div class="header__nav">
+          <a class="header__link">About</a>
+          <a class="header__link">Works</a>
+          <a class="header__link">Career</a>
+          <a class="header__link">GitHub</a>
+        </div>
+      </div>
+    </header>
+    <!-- <main class="main"> -->
+      <section class="section hero" aria-labelledby="hero-title" data-hero>
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <h1 class="hero__title" id="hero-title"><span data-hero-title>FRONTEND</span></h1>
+            <p class="hero__name" data-hero-name>Hwangmin Jang</p>
+            <p class="hero__description" data-hero-description>
+              <span>여행 상품 화면과 운영자가 쓰는 도구를 만듭니다.</span>
+              <span>출시 후 발견된 입력 폼과 API 연동 문제도 해결해 왔습니다.</span>
+            </p>
+          </div>
+
+            <div class="hero__cards" aria-hidden="true"> 
+            <div class="hero__card-position hero__card-position--coffee">
+              <div class="hero__card" data-hero-card>
+                <p class="hero__card-title">Morrow Coffee</p>
+                <p class="hero__card-description">커피 쇼핑몰</p>
+                <img class="hero__card-image" src="/src/assets/morrow-coffee.jpg"
+                     alt="" width="1376" height="768">
+              </div>
+            </div>
+            <div class="hero__card-position hero__card-position--dashboard">
+              <div class="hero__card hero__card--dashboard" data-hero-card>
+                <p class="hero__card-title">FlowOps Admin</p>
+                <p class="hero__card-description">주문·재고 관리 대시보드</p>
+                <img class="hero__card-image hero__card-image--dashboard"
+                     src="/src/assets/flowops-admin.png" alt="" width="606" height="178">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
