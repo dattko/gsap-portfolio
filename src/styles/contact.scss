@@ -1,0 +1,38 @@
+@use 'global';
+
+.contact {
+  background: #242424;
+  color: global.$textMuted;
+
+  &__container {
+    padding-block: global.$content-block-padding;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 36px;
+  }
+
+  &__copy .eyebrow,
+  &__copy .desc {
+    color: global.$muted;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  &__link {
+    display: block;
+    padding: 14px 20px;
+    border: 1px solid #777;
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      border-color: global.$textMuted;
+      background: global.$textMuted;
+      color: global.$background-black;
+    }
+  }
+}

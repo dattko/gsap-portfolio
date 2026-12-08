@@ -1,0 +1,45 @@
+@use 'global';
+
+.case-studies {
+  background: #e7e7e7;
+
+  &__container {
+    padding-block: global.$content-block-padding;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 56px;
+  }
+
+  &__copy {
+    max-width: 680px;
+  }
+
+  &__item {
+    display: grid;
+    grid-template-columns: 450px minmax(0, 1fr);
+    align-items: start;
+    gap: 72px;
+    width: 100%;
+    padding-top: 36px;
+    border-top: 1px solid #afafaf;
+  }
+
+  &__heading,
+  &__details,
+  &__detail {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__heading {
+    gap: 16px;
+  }
+
+  &__details {
+    gap: 24px;
+  }
+
+  &__detail {
+    gap: 12px;
+  }
+}

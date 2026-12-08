@@ -1,5 +1,5 @@
 @use 'global';
-@use 'functions' as fn;
+@use '_functions' as fn;
 
 .header {
   position: fixed;
@@ -8,7 +8,7 @@
   z-index: 100;
   width: 100%;
   height: global.$header-height;
-  background: global.$background;
+  background: global.$background-black;
 
   &__logo-text,
   &__link {
@@ -28,5 +28,17 @@
   &__link {
     padding: 16px;
     font-size: fn.rem(15px);
+    text-decoration: none;
+    text-underline-offset: 4px;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
   }
+}
+
+#about,
+#career {
+  scroll-margin-top: global.$header-height;
 }

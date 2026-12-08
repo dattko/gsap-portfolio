@@ -1,0 +1,225 @@
+@use 'global';
+@use 'functions' as fn;
+
+@media (max-width: 1239px) {
+  .main {
+    overflow-x: clip;
+  }
+
+  .main,
+  .section {
+    min-width: 0;
+  }
+
+  .container {
+    padding-inline: 32px;
+  }
+
+  .copy-box {
+    gap: 20px;
+  }
+
+  h2 {
+    font-size: fn.rem(48px);
+  }
+
+  h3 {
+    font-size: fn.rem(34px);
+  }
+
+  h4 {
+    font-size: fn.rem(22px);
+  }
+
+  h2,
+  h3,
+  h4,
+  .text,
+  .desc {
+    word-break: keep-all;
+  }
+
+  .header__link {
+    padding: 12px;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 100svh;
+    padding-top: global.$header-height;
+
+    &__inner {
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 48px;
+      padding: 64px 32px;
+    }
+
+    &__title {
+      font-size: fn.rem(108px);
+    }
+
+    &__cards {
+      position: relative;
+      inset: auto;
+      display: flex;
+      gap: 12px;
+      max-width: 100%;
+      padding-inline: 12px;
+    }
+
+    &__card-position {
+      position: relative;
+      inset: auto;
+      width: 250px;
+    }
+
+    &__card-title {
+      font-size: fn.rem(24px);
+    }
+  }
+
+  .how-build__container,
+  .selected-work__container,
+  .case-studies__container,
+  .career__container,
+  .contact__container {
+    gap: 32px;
+    padding-block: 64px;
+  }
+
+  .how-build {
+    &__list {
+      width: 100%;
+      gap: 20px;
+    }
+
+    &__item {
+      max-width: calc(50% - 10px);
+    }
+
+    &__demo {
+      min-height: 144px;
+    }
+  }
+
+  .selected-work {
+    &__image {
+      height: 210px;
+    }
+
+    &__body {
+      padding: 24px;
+    }
+  }
+
+  .case-studies__item,
+  .career__item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding-top: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  $mobile-header-height: 92px;
+
+  #about,
+  #career {
+    scroll-margin-top: $mobile-header-height;
+  }
+
+  .container {
+    padding-inline: 20px;
+  }
+
+  h2 {
+    font-size: fn.rem(38px);
+  }
+
+  h3 {
+    font-size: fn.rem(28px);
+  }
+
+  h4 {
+    font-size: fn.rem(20px);
+  }
+
+  p.desc {
+    font-size: fn.rem(16px);
+  }
+
+  .header {
+    height: $mobile-header-height;
+
+    .container {
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    &__nav {
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    &__link {
+      padding: 10px 0;
+      font-size: fn.rem(14px);
+    }
+  }
+
+  .hero {
+    min-height: 0;
+    padding-top: $mobile-header-height;
+
+    &__inner {
+      justify-content: flex-start;
+      padding: 72px 20px;
+    }
+
+    &__title {
+      font-size: fn.rem(52px);
+    }
+
+    &__cards {
+      display: none;
+    }
+
+    &__description {
+      font-size: fn.rem(16px);
+    }
+  }
+
+  .how-build__container,
+  .selected-work__container,
+  .case-studies__container,
+  .career__container,
+  .contact__container {
+    gap: 24px;
+    padding-block: 48px;
+  }
+
+  .how-build__item {
+    max-width: none;
+  }
+
+  .selected-work {
+    scroll-margin-top: $mobile-header-height;
+
+    &__image {
+      height: 190px;
+    }
+
+    &__body {
+      padding: 20px;
+    }
+  }
+
+  .case-studies__item,
+  .career__item {
+    gap: 18px;
+  }
+}

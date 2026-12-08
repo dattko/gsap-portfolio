@@ -17,35 +17,43 @@
         <div class="header__logo">
           <p class="header__logo-text">HM / UI WORKS</p>
         </div>
-        <div class="header__nav">
-          <a class="header__link">About</a>
-          <a class="header__link">Works</a>
-          <a class="header__link">Career</a>
-          <a class="header__link">GitHub</a>
-        </div>
+        <nav class="header__nav" aria-label="주 메뉴">
+          <a class="header__link" href="#about">About</a>
+          <a class="header__link" href="#selected-work">Works</a>
+          <a class="header__link" href="#career">Career</a>
+          <a class="header__link" href="https://github.com/dattko">GitHub</a>
+        </nav>
       </div>
     </header>
-    <!-- <main class="main"> -->
-      <section class="section hero" aria-labelledby="hero-title" data-hero>
-        <div class="container hero__inner">
+    <main class="main">
+      <section class="section hero" aria-labelledby="hero-title" >
+        <div class="container hero__inner" data-hero>
           <div class="hero__copy">
-            <h1 class="hero__title" id="hero-title"><span data-hero-title>FRONTEND</span></h1>
+            <h1 class="hero__title" id="hero-title" aria-label="FRONTEND">
+              <span class="hero__title-letters" aria-hidden="true">
+                <span data-hero-letter>F</span>
+                <span data-hero-letter>R</span>
+                <span data-hero-letter>O</span>
+                <span data-hero-letter>N</span>
+                <span data-hero-letter>T</span>
+                <span data-hero-letter>E</span>
+                <span data-hero-letter>N</span>
+                <span data-hero-letter>D</span>
+              </span>
+            </h1>
             <p class="hero__name" data-hero-name>Hwangmin Jang</p>
             <p class="hero__description" data-hero-description>
-              <span>여행 상품 화면과 운영자가 쓰는 도구를 만듭니다.</span>
-              <span>출시 후 발견된 입력 폼과 API 연동 문제도 해결해 왔습니다.</span>
+              <span>고객이 쓰는 웹과 운영팀이 매일 쓰는 백오피스를 개발해 온 프론트엔드 개발자 장황민입니다.</span>
+              <span>상품 화면부터 정산·기록 조회까지, 화면에서 데이터를 읽고 입력하는 흐름을 구현했습니다.</span>
             </p>
+            <!-- <div class="hero__shapes" aria-hidden="true">
+              <span class="hero__shape hero__shape--ring" data-hero-shape="52"></span>
+              <span class="hero__shape hero__shape--diamond" data-hero-shape="-72"></span>
+              <span class="hero__shape hero__shape--disc" data-hero-shape="92"></span>
+            </div> -->
           </div>
 
-            <div class="hero__cards" aria-hidden="true"> 
-            <div class="hero__card-position hero__card-position--coffee">
-              <div class="hero__card" data-hero-card>
-                <p class="hero__card-title">Morrow Coffee</p>
-                <p class="hero__card-description">커피 쇼핑몰</p>
-                <img class="hero__card-image" src="/src/assets/morrow-coffee.jpg"
-                     alt="" width="1376" height="768">
-              </div>
-            </div>
+            <div class="hero__cards" aria-hidden="true">
             <div class="hero__card-position hero__card-position--dashboard">
               <div class="hero__card hero__card--dashboard" data-hero-card>
                 <p class="hero__card-title">FlowOps Admin</p>
@@ -54,7 +62,275 @@
                      src="/src/assets/flowops-admin.png" alt="" width="606" height="178">
               </div>
             </div>
+            <div class="hero__card-position hero__card-position--coffee">
+              <div class="hero__card" data-hero-card>
+                <p class="hero__card-title">Morrow Coffee</p>
+                <p class="hero__card-description">커피 쇼핑몰</p>
+                <img class="hero__card-image" src="/src/assets/morrow-coffee.jpg" alt="" width="1376" height="768">
+              </div>
+            </div>
           </div>
+        </div>
+      </section>
+      <section class="section how-build" id="about">
+        <div class="container how-build__container">
+          <div class="how-build__copy copy-box">
+            <p class="eyebrow">HOW I BUILD</p>
+            <h2>화면의 기본부터<br>
+              탄탄하게.</h2>
+            <p class="desc">사용자가 화면에서 무엇을 먼저 보고 어떤 입력을 해야 하는지 살핍니다. 비슷한 화면이 여러 곳에서 쓰이면 반복되는 UI와 검증 로직부터 묶습니다.</p>
+          </div>
+          <ul class="how-build__list">
+            <li class="how-build__item">
+              <h4 class="how-build__item-title">
+                화면의 흐름
+              </h4>
+              <p class="text how-build__text">
+                ACEMA CMS의 등록·수정 화면에서 공통 입력 항목과 검증 로직을 재사용하고, 화면별로 달라지는 조건을 따로 처리했습니다.
+              </p>
+              <div class="how-build__demo" data-how-demo="flow" aria-hidden="true">
+                <svg viewBox="0 0 420 160" focusable="false">
+                  <rect class="how-build__demo-frame" x="26" y="34" width="135" height="92" rx="6"/>
+                  <text x="45" y="62">여행 상품</text>
+                  <path class="how-build__demo-line" d="M45 82h96m-96 17h56"/>
+                  <path class="how-build__demo-line" d="M172 80h72m-9-7 9 7-9 7" data-demo-path/>
+                  <g data-demo-result>
+                    <rect class="how-build__demo-frame" x="259" y="34" width="135" height="92" rx="6"/>
+                    <text x="278" y="62">입력 폼</text>
+                    <path class="how-build__demo-line" d="M278 79h96m-96 15h96m-96 15h54"/>
+                  </g>
+                </svg>
+              </div>
+            </li>
+            <li class="how-build__item">
+              <h4 class="how-build__item-title">
+                작은 화면
+              </h4>
+              <p class="text how-build__text">
+                단독 퍼블리싱 작업에서는 화면 크기에 따라 정보의 순서와 여백을 조정했습니다. 모바일에서도 중요한 내용을 먼저 읽을 수 있게 만듭니다.
+              </p>
+              <div class="how-build__demo" data-how-demo="viewport" aria-hidden="true">
+                <svg viewBox="0 0 420 160" focusable="false">
+                  <rect class="how-build__demo-frame" x="91" y="18" width="144" height="124" rx="7" data-demo-viewport/>
+                  <path class="how-build__demo-line" d="M108 43h108"/>
+                  <g class="how-build__demo-tile">
+                    <rect x="109" y="55" width="106" height="23" rx="3"/>
+                    <rect x="109" y="85" width="106" height="23" rx="3" data-demo-tile/>
+                    <rect x="109" y="115" width="106" height="11" rx="3"/>
+                  </g>
+                  <text x="268" y="85">2열 → 1열</text>
+                </svg>
+              </div>
+            </li>
+            <li class="how-build__item">
+              <h4 class="how-build__item-title">
+                움직임의 이유
+              </h4>
+              <p class="text how-build__text">
+                이 포트폴리오에서는 스크롤을 따라 문구와 카드가 차례로 들어옵니다. 모션이 끝나면 각 요소는 제자리에서 읽을 수 있습니다.
+              </p>
+              <div class="how-build__demo" data-how-demo="cards" aria-hidden="true">
+                <svg viewBox="0 0 420 160" focusable="false">
+                  <path class="how-build__demo-line" d="M36 124h348" stroke-dasharray="5 7"/>
+                  <g data-demo-card>
+                    <rect class="how-build__demo-frame" x="59" y="35" width="135" height="80" rx="6"/>
+                    <rect class="how-build__demo-tile" x="74" y="50" width="105" height="28" rx="3"/>
+                    <path class="how-build__demo-line" d="M74 92h76"/>
+                  </g>
+                  <g data-demo-card>
+                    <rect class="how-build__demo-frame" x="226" y="35" width="135" height="80" rx="6"/>
+                    <rect class="how-build__demo-tile" x="241" y="50" width="105" height="28" rx="3"/>
+                    <path class="how-build__demo-line" d="M241 92h76"/>
+                  </g>
+                </svg>
+              </div>
+            </li>
+            <li class="how-build__item">
+              <h4 class="how-build__item-title">
+                수정하기 쉬운 구조
+              </h4>
+              <p class="text how-build__text">
+                ACEMA CMS에서는 API 호출, 데이터 모델, UI를 분리했습니다. 기능을 바꿀 때 어디를 수정해야 하는지 알아보기 쉬운 구조를 선호합니다.
+              </p>
+              <div class="how-build__demo" data-how-demo="layers" aria-hidden="true">
+                <svg viewBox="0 0 420 160" focusable="false">
+                  <g data-demo-layer>
+                    <rect class="how-build__demo-frame" x="96" y="17" width="228" height="32" rx="4"/>
+                    <text x="116" y="38">API</text>
+                    <path class="how-build__demo-line" d="M223 33h79"/>
+                  </g>
+                  <g data-demo-layer>
+                    <rect class="how-build__demo-frame" x="96" y="64" width="228" height="32" rx="4"/>
+                    <text x="116" y="85">Model</text>
+                    <path class="how-build__demo-line" d="M223 80h79"/>
+                  </g>
+                  <g data-demo-layer>
+                    <rect class="how-build__demo-frame" x="96" y="111" width="228" height="32" rx="4"/>
+                    <text x="116" y="132">UI</text>
+                    <path class="how-build__demo-line" d="M223 127h79"/>
+                  </g>
+                </svg>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section selected-work" id="selected-work" aria-labelledby="selected-work-title">
+        <div class="container selected-work__container">
+          <div class="selected-work__copy copy-box">
+            <p class="eyebrow">PERSONAL PROJECT</p>
+            <h2 id="selected-work-title">Selected Work</h2>
+            <p class="desc">FlowOps는 쇼핑몰 고객 웹 Morrow Coffee와 운영 웹 FlowOps Admin을 하나의 저장소에서 개발한 개인 프로젝트입니다.</p>
+          </div>
+
+          <div class="selected-work__viewport">
+            <div class="selected-work__list">
+              <article class="selected-work__item">
+                <figure class="selected-work__preview">
+                  <img class="selected-work__image" src="/src/assets/morrow-product-preview.webp"
+                       alt="상품 설명, 가격, 장바구니 버튼을 표시한 Morrow Coffee 상품 상세 화면" width="1180" height="500" loading="lazy">
+                </figure>
+                <div class="selected-work__body">
+                  <p class="eyebrow">FlowOps · 고객 웹</p>
+                  <h3>Morrow Coffee</h3>
+                  <p class="text">커피 상품을 둘러보고 상세 정보를 확인할 수 있는 쇼핑몰입니다.</p>
+                  <a class="selected-work__link" href="https://morrow-web-omega.vercel.app/">Morrow Coffee 열기</a>
+                </div>
+              </article>
+              <article class="selected-work__item">
+                <figure class="selected-work__preview">
+                  <img class="selected-work__image" src="/src/assets/flowops-orders-preview.webp"
+                       alt="예시 데이터로 재현한 FlowOps 주문 목록과 상태 필터" width="1180" height="500" loading="lazy">
+                </figure>
+                <div class="selected-work__body">
+                  <p class="eyebrow">FlowOps · 운영 웹</p>
+                  <h3>FlowOps Admin</h3>
+                  <p class="text">주문·고객·재고를 관리하는 대시보드입니다. 목록 필터를 URL에 저장해 새로고침하거나 뒤로 이동해도 같은 조건으로 볼 수 있게 했습니다.</p>
+                  <a class="selected-work__link" href="https://flowops-admin.vercel.app/">FlowOps Admin 열기</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-studies" id="case-studies" aria-labelledby="case-studies-title">
+        <div class="container case-studies__container">
+          <div class="case-studies__copy copy-box">
+            <p class="eyebrow">CASE STUDIES</p>
+            <h2 id="case-studies-title">실무에서 해결한 일</h2>
+            <p class="desc">룰루메딕에서 팀과 함께 개발한 서비스 중 제가 맡았던 작업입니다.</p>
+          </div>
+
+          <article class="case-studies__item" id="acema">
+            <div class="case-studies__heading">
+              <p class="eyebrow">ACEMA CMS · 운영 백오피스</p>
+              <h3>정산마다 달랐던<br>API 요청을 맞추다</h3>
+            </div>
+            <div class="case-studies__details">
+              <div class="case-studies__detail">
+                <h4>어떤 문제였나</h4>
+                <p class="text">유사한 파트너 정산 기능인데 API마다 요청 데이터의 형식이 달라, 기능마다 어떤 값을 보내야 하는지 따로 확인해야 했습니다.</p>
+              </div>
+              <div class="case-studies__detail">
+                <h4>내가 한 일</h4>
+                <p class="text">백엔드 담당자들과 요청 형식을 맞췄습니다. 프론트엔드에서는 API 호출, 데이터 모델, UI를 분리하고 처리 로직을 커스텀 훅으로 옮겼습니다.</p>
+              </div>
+              <div class="case-studies__detail">
+                <h4>무엇이 달라졌나</h4>
+                <p class="text">정산 기능별로 달랐던 요청 형식을 같은 기준으로 맞췄습니다. 요청 규격을 수정할 때 API 호출과 데이터 모델을 화면 코드와 분리해서 확인할 수 있게 했습니다.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-studies__item" id="jupiter">
+            <div class="case-studies__heading">
+              <p class="eyebrow">Jupiter · 어시스트카드 고객 웹</p>
+              <h3>여행 상품 UI와<br>입력 오류 대응</h3>
+            </div>
+            <div class="case-studies__details">
+              <div class="case-studies__detail">
+                <h4>맡은 범위</h4>
+                <p class="text">단기여행, 유학·장기체류, 워킹홀리데이 상품 화면과 이벤트 페이지의 UI를 구현했습니다.</p>
+              </div>
+              <div class="case-studies__detail">
+                <h4>출시 후 한 일</h4>
+                <p class="text">운영 중 발생한 오류를 확인하고, 입력 폼과 API 연동에서 문제가 생기는 부분을 수정했습니다.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section career" id="career" aria-labelledby="career-title">
+        <div class="container career__container">
+          <div class="career__copy copy-box">
+            <p class="eyebrow">EXPERIENCE</p>
+            <h2 id="career-title">Career</h2>
+          </div>
+
+          <div class="career__list">
+            <article class="career__item">
+              <div class="career__company">
+                <h3>룰루메딕</h3>
+                <p class="text">프론트엔드 개발</p>
+                <p class="text"><time datetime="2024-11">2024.11</time> – <time datetime="2025-11">2025.11</time></p>
+              </div>
+              <ul class="career__projects">
+                <li class="career__project">
+                  <h4>ACEMA CMS</h4>
+                  <p class="text">쿠폰·케이스·게시판·파트너 정산 기능을 개발하고 유지보수했습니다. 백엔드 개발자와 정산 API 요청 형식을 맞추고, 등록·수정 폼의 검증 로직을 재사용할 수 있게 구성했습니다.</p>
+                </li>
+                <li class="career__project">
+                  <h4>마이데이터 의료기록 웹</h4>
+                  <p class="text">의료기록 목록·상세, 동의내역, 접속기록 조회 화면을 개발했습니다. 진료기록을 날짜와 의료기관별로 묶어 볼 수 있게 구성했습니다.</p>
+                </li>
+                <li class="career__project">
+                  <h4>Jupiter</h4>
+                  <p class="text">팀 프로젝트에서 여행 상품과 이벤트 페이지의 반응형 UI를 구현했습니다.</p>
+                </li>
+                <li class="career__project">
+                  <h4>웹 리뉴얼 퍼블리싱</h4>
+                  <p class="text">별도 웹 리뉴얼에서 시맨틱 마크업, 반응형 레이아웃, 스크롤 인터랙션을 단독으로 담당했습니다.</p>
+                </li>
+              </ul>
+            </article>
+            <article class="career__item">
+              <div class="career__company">
+                <h3>비즈비</h3>
+                <p class="text">UI/UX Developer · 주임</p>
+                <p class="text"><time datetime="2022-04">2022.04</time> – <time datetime="2024-06">2024.06</time></p>
+              </div>
+              <ul class="career__projects">
+                <li class="career__project">
+                  <h4>인트라넷 리뉴얼</h4>
+                  <p class="text">React에서 일정 등록·필터와 월·주·일 캘린더를 구현했습니다.</p>
+                </li>
+                <li class="career__project">
+                  <h4>고파츠 ERP</h4>
+                  <p class="text">Vue 기반 ERP 데이터 테이블에 가상 스크롤과 페이지네이션을 적용했습니다.</p>
+                </li>
+                <li class="career__project">
+                  <h4>복지몰 앱 리뉴얼</h4>
+                  <p class="text">React Native 앱의 전역 상태 관리 구조를 정리하고 공통 모달과 입력 UI를 개발했습니다.</p>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact__container">
+          <div class="contact__copy copy-box">
+            <p class="eyebrow">CONTACT</p>
+            <h2 id="contact-title">함께 만들 다음 화면을<br>기다립니다.</h2>
+            <p class="desc">장황민 · 프론트엔드 개발자</p>
+          </div>
+          <ul class="contact__links">
+            <li><a class="contact__link" href="mailto:jhwangmin@gmail.com">이메일 보내기</a></li>
+            <li><a class="contact__link" href="https://github.com/dattko">GitHub 보기</a></li>
+          </ul>
         </div>
       </section>
     </main>

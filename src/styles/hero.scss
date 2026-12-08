@@ -5,8 +5,14 @@
   position: relative;
   overflow: clip;
   border: 0;
-  background: global.$background;
+  background: global.$background-black;
   color: global.$textMuted;
+  height: 100svh;
+  @media (prefers-reduced-motion: no-preference) {
+    &:last-child {
+      min-height: 124svh;
+    }
+  }
 
   &__inner {
     position: relative;
@@ -18,18 +24,19 @@
     display: flex;
     flex-direction: column;
     min-width: 0;
+    z-index: 1;
   }
 
   &__title {
     overflow: clip;
     margin-bottom: fn.rem(24px);
-    font-size: clamp(fn.rem(42px), 15.65vw, fn.rem(76px));
+    font-size: fn.rem(76px);
     font-weight: 900;
     letter-spacing: -0.06em;
+  }
 
-    span {
-      display: block;
-    }
+  &__title-letters {
+    display: flex;
   }
 
   &__name {
@@ -50,30 +57,69 @@
     }
   }
 
+  &__shapes {
+    position: relative;
+    width: min(100%, 240px);
+    height: 96px;
+    margin-block: 24px 18px;
+    pointer-events: none;
+  }
+
+  &__shape {
+    position: absolute;
+    display: block;
+
+    &--ring {
+      top: 8px;
+      left: 0;
+      width: 64px;
+      aspect-ratio: 1;
+      border: 1px solid #8c8c8c;
+      border-radius: 50%;
+    }
+
+    &--diamond {
+      top: 40px;
+      left: 95px;
+      width: 40px;
+      aspect-ratio: 1;
+      border: 1px solid #757575;
+      rotate: 45deg;
+    }
+
+    &--disc {
+      top: 10px;
+      left: 176px;
+      width: 28px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #a3a3a3;
+    }
+  }
+
   &__cards {
     display: none;
   }
 
   @media (min-width: global.$breakpoint-desktop) {
+    min-height: 1000px;
+    
     &__inner {
-      min-height: min(44.1vw, 635px);
-      padding: min(10.35vw, 149px) global.$content-padding 0;
+      padding-top: 260px;
     }
 
     &__title {
       margin-bottom: fn.rem(32px);
-      font-size: min(14.45vw, fn.rem(208px));
-      letter-spacing: -0.0577em;
+      font-size: fn.rem(208px);
     }
 
     &__name {
-      margin-bottom: fn.rem(16px);
-      font-size: clamp(fn.rem(26px), 2.5vw, fn.rem(36px));
+      margin-bottom: fn.rem(24px);
+      font-size: fn.rem(36px);
     }
 
     &__description {
-      max-width: min(fn.rem(520px), 46vw);
-      font-size: clamp(fn.rem(16px), 1.25vw, fn.rem(18px));
+      font-size: fn.rem(18px);
     }
 
     &__cards {
@@ -81,31 +127,34 @@
       inset: 0;
       display: block;
       pointer-events: none;
+      perspective: 1000px;
+      perspective-origin: 65% 58%;
     }
 
     &__card-position {
       position: absolute;
 
       &--coffee {
-        top: clamp(280px, 28.3vw, 407px);
-        left: 56.9%;
-        width: 24.31%;
-        rotate: -7deg;
+        bottom: 60px;
+        right: 0;
+        width: 420px;
+        rotate: 8deg;
       }
 
       &--dashboard {
-        top: clamp(320px, 32.1vw, 462px);
-        left: 74.5%;
-        width: 21.53%;
-        rotate: 8deg;
+
+        bottom: 160px;
+        right: 310px;
+        width: 380px;
+        rotate: -8deg;
       }
     }
   }
 
   &__card {
     display: grid;
-    gap: clamp(6px, 0.7vw, 10px);
-    padding: clamp(8px, 1.25vw, 18px);
+    gap: 10px;
+    padding: 18px;
     overflow: clip;
     background: #d5d5d5;
     color: global.$text;
@@ -116,14 +165,14 @@
   }
 
   &__card-title {
-    font-size: clamp(fn.rem(15px), 2.12vw, fn.rem(32px));
+    font-size: fn.rem(32px);
     font-weight: 900;
     line-height: 1.15;
     letter-spacing: -0.02em;
   }
 
   &__card-description {
-    font-size: clamp(fn.rem(8px), 0.83vw, fn.rem(12px));
+    font-size: fn.rem(12px);
     line-height: 1.5;
   }
 
@@ -131,7 +180,6 @@
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 314 / 149;
     object-fit: cover;
 
     &--dashboard {
